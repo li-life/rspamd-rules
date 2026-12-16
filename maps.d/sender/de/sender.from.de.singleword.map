@@ -59,7 +59,7 @@
 /adresscenter/i
 /adressqualität/iu
 
-/adventskalender/i
+# /adventskalender/i
 
 /^ag$/i
 /ag.?angebote?/i
@@ -1115,6 +1115,8 @@
 /schnelltest/i
 /schnellkomposter/i
 /schnelllieferdienst/i
+
+/schoenheit/i
 
 /schockierende/i
 /schockierte?/i
