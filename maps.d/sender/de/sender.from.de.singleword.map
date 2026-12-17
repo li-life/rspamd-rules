@@ -538,6 +538,8 @@
 /größerer/i
 /grösserer/i
 
+/gutscheincode/i
+
 /guthaben/i
 #/ gutscheine?/i
 /^gutscheine?$/i
@@ -1430,6 +1432,7 @@
 /verschlüsselungsprotokoll/i
 /verständlich/iu
 
+/vertragskorrespondenz/i
 /vertraulich/i
 /verfolgungsteam/i
 
