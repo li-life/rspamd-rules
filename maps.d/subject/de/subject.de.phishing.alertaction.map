@@ -1022,7 +1022,8 @@
 
 /wichtige?.{1,15}(hinweis|info(rmation)?|mitteilung).{1,15}validierung/i
 /wichtige?.{1,15}(hinweis|info(rmation)?|mitteilung).{1,10}verdächtige aktivität/iu
-/wichtige?.{1,15}(hinweis|info(rmation)?|mitteilung).{1,10}von/i
+
+# /wichtige?.{1,15}(hinweis|info(rmation)?|mitteilung).{1,10}von/i
 
 /wichtige?.{1,15}(hinweis|info(rmation)?|mitteilung).{1,10}zahlung von/i
 /wichtige?.{1,10}(hinweis|info(rmation)?|mitteilung).{1,15}zahlungsdaten/i
@@ -1110,12 +1111,12 @@
 /zahlung für ihre?.{1,10}(paket|sendung) erforderlich/i
 
 /zahlungsdetails.{1,10}prüfen/iu
+/zahlungserinnerung.{1,10}ihr parkvorgang/i
 
 /zahlungsproblem.{1,10}(erkannt|festgestellt).{1,15}konto aktualisieren/i
 /zahlungsproblem.{1,10}(erkannt|festgestellt).{1,15}jetzt manuell/i
 
 /zahlung.{1,10}jetzt erneuern/i
-/zahlungsinformationen bei.{1,15}sind veraltet/i
 /zahlungsprüfung.{1,10}erforderlich/iu
 
 /zugang reaktivieren.{1,10}jetzt handeln/i
