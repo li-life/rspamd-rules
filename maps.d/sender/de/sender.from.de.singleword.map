@@ -74,6 +74,7 @@
 /aktionspartner/i
 /aktionsteam/i
 /aktionszentrale/i
+/aktionszins/i
 
 /aktivitäts.?center/i
 /aktivierung/i
@@ -503,6 +504,7 @@
 /gesundheits.?team/i
 /gesundheitstipps/i
 /gesundheitswarnung/i
+/gesundheitswissen/i
 /gesundheitszentrum$/i
 
 /gesundplan/i
@@ -852,6 +854,7 @@
 /männerformel/iu
 /männergesundheit/iu
 /männergesundheitsredaktion/iu
+/männerkraft/iu
 /männlichkeit/iu
 
 /malware.?schutz/i
